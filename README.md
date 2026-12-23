@@ -6,7 +6,7 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-  CSE (Data Science) student with an interest in software development and technology.
+  A student with an interest in software development and technology.
   <br/>
   Currently building my programming skills and exploring web development, databases and Data Science.
   <br/>
